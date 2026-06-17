@@ -1,0 +1,8 @@
+streamlit>=1.35.0
+google-genai>=0.1.1
+edge-tts>=6.1.12
+streamlit-mic-recorder>=0.0.8
+gTTS>=2.5.1
+pillow>=10.0.0
+pytz
+
